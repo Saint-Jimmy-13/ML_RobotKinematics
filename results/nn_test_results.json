@@ -1,0 +1,59 @@
+{
+  "2R": {
+    "MSE": 3.8094542105682194e-05,
+    "MAE": 0.004300877917557955,
+    "Jacobian_MAE": 0.017245317995548248,
+    "Best_Params": {
+      "hidden_units": [
+        256,
+        128,
+        64
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.01,
+      "batch_size": 32,
+      "epochs": 100
+    },
+    "Training_Time": 4.528825521469116,
+    "Grid_Search_Time": 74.49605655670166
+  },
+  "3R": {
+    "MSE": 1.3987433703732677e-05,
+    "MAE": 0.002862280933186412,
+    "Jacobian_MAE": 0.012403974868357181,
+    "Best_Params": {
+      "hidden_units": [
+        256,
+        128,
+        64
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "epochs": 100
+    },
+    "Training_Time": 25.899823427200317,
+    "Grid_Search_Time": 220.3568024635315
+  },
+  "5R": {
+    "MSE": 2.4285624022013508e-05,
+    "MAE": 0.003875626949593425,
+    "Jacobian_MAE": 0.009697558290014664,
+    "Best_Params": {
+      "hidden_units": [
+        256,
+        128,
+        64
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "epochs": 100
+    },
+    "Training_Time": 94.37687730789185,
+    "Grid_Search_Time": 1611.2535145282745
+  }
+}

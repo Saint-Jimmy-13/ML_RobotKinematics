@@ -1,0 +1,62 @@
+{
+  "2R": {
+    "SVM": {
+      "MSE": 5.0771558878406436e-05,
+      "MAE": 0.006283243895281216,
+      "Best_Params": {
+        "reg__estimator__C": 10.0,
+        "reg__estimator__epsilon": 0.01
+      },
+      "Training_Time": 2.6662404537200928
+    },
+    "KNN": {
+      "MSE": 0.00011861388959526697,
+      "MAE": 0.007051081602547791,
+      "Best_Params": {
+        "reg__estimator__n_neighbors": 5,
+        "reg__estimator__weights": "distance"
+      },
+      "Training_Time": 0.05837559700012207
+    }
+  },
+  "3R": {
+    "SVM": {
+      "MSE": 3.5729893482957254e-05,
+      "MAE": 0.00523880921290496,
+      "Best_Params": {
+        "reg__estimator__C": 10.0,
+        "reg__estimator__epsilon": 0.01
+      },
+      "Training_Time": 1.6022300720214844
+    },
+    "KNN": {
+      "MSE": 0.00013074561778125918,
+      "MAE": 0.008059288891907504,
+      "Best_Params": {
+        "reg__estimator__n_neighbors": 7,
+        "reg__estimator__weights": "distance"
+      },
+      "Training_Time": 0.08357071876525879
+    }
+  },
+  "5R": {
+    "SVM": {
+      "MSE": 1.7121321504617943e-05,
+      "MAE": 0.0033724067320621454,
+      "Best_Params": {
+        "reg__estimator__C": 10.0,
+        "reg__estimator__epsilon": 0.01
+      },
+      "Training_Time": 585.8600058555603
+    },
+    "KNN": {
+      "MSE": 0.00033404089959279015,
+      "MAE": 0.013376974385469606,
+      "Best_Params": {
+        "reg__estimator__n_neighbors": 7,
+        "reg__estimator__weights": "distance"
+      },
+      "Training_Time": 6.218556642532349
+    }
+  }
+}

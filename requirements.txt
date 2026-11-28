@@ -1,0 +1,12 @@
+gymnasium==1.0.0
+gymnasium[mujoco]
+mujoco
+numpy
+pandas
+scikit-learn
+tensorflow[and-cuda]
+matplotlib
+seaborn
+jupyter
+nbconvert
+ipykernel

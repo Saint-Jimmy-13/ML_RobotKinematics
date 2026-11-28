@@ -1,0 +1,202 @@
+[
+  {
+    "params": {
+      "hidden_units": [
+        512,
+        256
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "batch_size": 16,
+      "epochs": 100
+    },
+    "val_loss": 2.9024780815234408e-05,
+    "training_time": 22.074005603790283,
+    "epochs_ran": 33
+  },
+  {
+    "params": {
+      "hidden_units": [
+        512,
+        256
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "epochs": 100
+    },
+    "val_loss": 3.358183676027693e-05,
+    "training_time": 16.76947593688965,
+    "epochs_ran": 42
+  },
+  {
+    "params": {
+      "hidden_units": [
+        512,
+        256
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.01,
+      "batch_size": 16,
+      "epochs": 100
+    },
+    "val_loss": 0.00012063051690347493,
+    "training_time": 11.821489810943604,
+    "epochs_ran": 17
+  },
+  {
+    "params": {
+      "hidden_units": [
+        512,
+        256
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.01,
+      "batch_size": 32,
+      "epochs": 100
+    },
+    "val_loss": 6.048215800547041e-05,
+    "training_time": 13.23781704902649,
+    "epochs_ran": 31
+  },
+  {
+    "params": {
+      "hidden_units": [
+        128,
+        64,
+        32
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "batch_size": 16,
+      "epochs": 100
+    },
+    "val_loss": 2.1126317733433098e-05,
+    "training_time": 33.562177419662476,
+    "epochs_ran": 53
+  },
+  {
+    "params": {
+      "hidden_units": [
+        128,
+        64,
+        32
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "epochs": 100
+    },
+    "val_loss": 2.127111110894475e-05,
+    "training_time": 21.394880294799805,
+    "epochs_ran": 57
+  },
+  {
+    "params": {
+      "hidden_units": [
+        128,
+        64,
+        32
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.01,
+      "batch_size": 16,
+      "epochs": 100
+    },
+    "val_loss": 0.00013551303709391505,
+    "training_time": 14.049299240112305,
+    "epochs_ran": 18
+  },
+  {
+    "params": {
+      "hidden_units": [
+        128,
+        64,
+        32
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.01,
+      "batch_size": 32,
+      "epochs": 100
+    },
+    "val_loss": 6.397005927283317e-05,
+    "training_time": 8.972334384918213,
+    "epochs_ran": 20
+  },
+  {
+    "params": {
+      "hidden_units": [
+        256,
+        128,
+        64
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "batch_size": 16,
+      "epochs": 100
+    },
+    "val_loss": 5.598749703494832e-05,
+    "training_time": 22.981269359588623,
+    "epochs_ran": 33
+  },
+  {
+    "params": {
+      "hidden_units": [
+        256,
+        128,
+        64
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "epochs": 100
+    },
+    "val_loss": 1.4215971532394178e-05,
+    "training_time": 25.899823427200317,
+    "epochs_ran": 64
+  },
+  {
+    "params": {
+      "hidden_units": [
+        256,
+        128,
+        64
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.01,
+      "batch_size": 16,
+      "epochs": 100
+    },
+    "val_loss": 8.336309838341549e-05,
+    "training_time": 17.475754261016846,
+    "epochs_ran": 24
+  },
+  {
+    "params": {
+      "hidden_units": [
+        256,
+        128,
+        64
+      ],
+      "dropout_rate": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.01,
+      "batch_size": 32,
+      "epochs": 100
+    },
+    "val_loss": 5.665133721777238e-05,
+    "training_time": 11.776910543441772,
+    "epochs_ran": 23
+  }
+]
