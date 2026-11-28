@@ -128,4 +128,4 @@ Results from executing [notebooks/robot_kinematics.ipynb](notebooks/robot_kinema
 | **3R** | `3.07e-5` | `3.85e-5` | `2.80e-4` |
 | **5R** | `2.70e-5` | `1.85e-5` | `6.17e-4` |
 
-*(Note: [report/Robot_Kinematics_Report.pdf](report/Robot_Kinematics_Report.pdf) preserves the original December 2024 course submission report; `results/` and `figures/` reflect the updated and verified pipeline.)*
+*(The report in [report/Robot_Kinematics_Report.pdf](report/Robot_Kinematics_Report.pdf) is synchronized with the verified metrics and figures above.)*
