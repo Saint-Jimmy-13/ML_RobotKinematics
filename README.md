@@ -129,3 +129,10 @@ Results from executing [notebooks/robot_kinematics.ipynb](notebooks/robot_kinema
 | **5R** | `2.70e-5` | `1.85e-5` | `6.17e-4` |
 
 *(The report in [report/Robot_Kinematics_Report.pdf](report/Robot_Kinematics_Report.pdf) is synchronized with the verified metrics and figures above.)*
+
+---
+
+## License & Third-Party Notices
+
+- **Original code, notebook, report, and artifacts:** Licensed under the [MIT License](LICENSE) (`Copyright (c) 2024-2026 Christian Pizzuti`).
+- **Simulation environments (`envs/`, base `run.py`):** Adapted from the Sapienza University of Rome Machine Learning course starter templates and Farama Gymnasium's `Reacher` (`__credits__ = ["Kallinteris-Andreas"]`, MIT License). Upstream starter files that did not specify an open-source license retain their original copyright and are not relicensed under MIT; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for details.
